@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** |Ajay Karthick R  | **Reg. No.:** | 212225230007 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |27-10-2026 | **Batch / Section:** | 26OD2248|
 
 ---
 
